@@ -1,0 +1,7 @@
+# Fuentes originales con contenido sin cifrar: nunca al repo (es público)
+Guia interactiva Tablero CAS.html
+Guía Primer Día – Proyecto CAS.html
+*.pptx
+fuente/
+content.json
+*.enc.json.bak
